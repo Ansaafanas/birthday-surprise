@@ -1,0 +1,16 @@
+{
+  "name": "birthday-surprise",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "description": "Interactive 3D birthday envelope, letter, and polaroid photo gallery built with Three.js and Vite.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "three": "^0.183.2",
+    "vite": "^8.0.6"
+  }
+}

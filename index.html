@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Happy Birthday</title>
+  <link rel="icon" type="image/png" href="./assets/icon.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="background background-left"></div>
+  <div class="background background-right"></div>
+  <div class="grain"></div>
+
+  <main class="app">
+    <canvas id="sceneCanvas" aria-label="Interactive birthday envelope"></canvas>
+
+    <div class="overlay overlay-letter" id="letterOverlay" aria-hidden="true">
+      <img id="letterImage" alt="Birthday letter" draggable="false" />
+    </div>
+
+    <div class="overlay overlay-gallery" id="galleryOverlay" aria-hidden="true">
+      <div class="gallery-stack" id="galleryStack"></div>
+    </div>
+  </main>
+
+  <script type="module" src="/script.js"></script>
+</body>
+</html>
